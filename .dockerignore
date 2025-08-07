@@ -1,0 +1,36 @@
+# Entorno virtual
+APIenv/
+venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Archivos de configuración local
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Logs
+*.log
+
+# Base de datos local (si tienes SQLite)
+*.db
+*.sqlite
+*.sqlite3
