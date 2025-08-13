@@ -1,7 +1,7 @@
 # Entorno virtual
-APIenv/
 venv/
 env/
+ENV/
 
 # Cache de Python
 __pycache__/
@@ -30,7 +30,7 @@ Thumbs.db
 # Logs
 *.log
 
-# Base de datos local (si tienes SQLite)
+# Base de datos local
 *.db
 *.sqlite
 *.sqlite3
